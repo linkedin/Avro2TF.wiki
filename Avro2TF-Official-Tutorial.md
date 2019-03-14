@@ -1,3 +1,4 @@
+![](https://github.com/linkedin/Avro2TF/blob/master/avro2tf-logo.png)
 # Background
 ## Avro2TF
 Avro2TF is a data preprocessing component inside TensorFlowIn. It is designed to fill the gap of data processing before training to make users’ training data ready to be consumed by deep learning training frameworks. It reads raw user input data with any format supported by Spark to generate Avro (LinkedIn as a heavy user) or TFRecord tensorized training data.
