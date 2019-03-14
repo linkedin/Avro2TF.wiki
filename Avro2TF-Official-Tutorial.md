@@ -1,3 +1,4 @@
+![](https://iwww.corp.linkedin.com/wiki/cf/display/ENGS/Avro2TF?preview=/251342072/257938121/Screen%20Shot%202019-02-13%20at%209.46.50%20PM.png)
 # Background
 ## Avro2TF
 Avro2TF is a data preprocessing component inside TensorFlowIn. It is designed to fill the gap of data processing before training to make users’ training data ready to be consumed by deep learning training frameworks. It reads raw user input data with any format supported by Spark to generate Avro (LinkedIn as a heavy user) or TFRecord tensorized training data.
@@ -50,7 +51,8 @@ In your terminal, run the following to launch a container for the docker image:
 
 `docker run -p 8080:8888 --name avro2tf-offcial-tutorial linkedin/avro2tf-official-tutorial:latest`
 
-Copy and paste the URL into your browser to play with a Jupyter notebook. (Change 8888 to 8080)
+Copy and paste the URL into your browser to play with a Jupyter notebook. 
+(Notice: Remember to change 8888 to 8080.)
 
 Docker image from Docker Hub:
 https://cloud.docker.com/u/linkedin/repository/docker/linkedin/avro2tf-official-tutorial
