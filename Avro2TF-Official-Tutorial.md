@@ -50,5 +50,11 @@ In your terminal, run the following to launch a container for the docker image:
 
 `docker run -p 8080:8888 --name avro2tf-offcial-tutorial linkedin/avro2tf-official-tutorial:latest`
 
+Copy and paste the URL into your browser to play with a Jupyter notebook. (Change 8888 to 8080)
+
 Docker image from Docker Hub:
 https://cloud.docker.com/u/linkedin/repository/docker/linkedin/avro2tf-official-tutorial
+
+The tutorial contains detailed instructions on how to run it within the Jupyter notebook.
+
+The tutorial sample gives you read permission. If you want to do some of your own quick experiments on it, feel free to "Make a copy" but not distribute it without noticing us.
