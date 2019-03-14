@@ -41,9 +41,14 @@ To install Docker, visit https://docs.docker.com/engine/installation/ and follow
 
 After you have installed Docker, launch the Docker daemon (this happens automatically on some systems).
 
-Click the Docker icon from your application folder. Then try something like,
-`docker login`
-`docker ps`
+Click the Docker icon from your application folder. Then try something like, `docker login`, `docker ps`.
+
+# Install Avro2TF Open Source Docker Image
+The next step is to install and launch the Avro2TF Open Source Docker image.
+
+In your terminal, run the following to launch a container for the docker image:
+
+`docker run -p 8080:8888 --name avro2tf-offcial-tutorial linkedin/avro2tf-official-tutorial:latest`
 
 Docker image from Docker Hub:
 https://cloud.docker.com/u/linkedin/repository/docker/linkedin/avro2tf-official-tutorial
