@@ -60,3 +60,5 @@ https://cloud.docker.com/u/linkedin/repository/docker/linkedin/avro2tf-official-
 The tutorial contains detailed instructions on how to run it within the Jupyter notebook.
 
 The tutorial sample gives you read permission. If you want to do some of your own quick experiments on it, feel free to "Make a copy" but not distribute it without noticing us.
+
+Start playing with our tutorials with movie lens and text data now! :)
