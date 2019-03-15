@@ -58,7 +58,9 @@ Docker image from Docker Hub:
 https://cloud.docker.com/u/linkedin/repository/docker/linkedin/avro2tf-official-tutorial
 
 The tutorial contains detailed instructions on how to run it within the Jupyter notebook.
+![](https://github.com/linkedin/Avro2TF/blob/master/avro2tf-assets/tutorial1.png)
 
 The tutorial sample gives you read permission. If you want to do some of your own quick experiments on it, feel free to "Make a copy" but not distribute it without noticing us.
 
 Start playing with our tutorials with movie lens and text data now! :)
+https://github.com/linkedin/Avro2TF/blob/master/avro2tf-assets/tutorial2.png
