@@ -1,7 +1,7 @@
 ![](https://github.com/linkedin/Avro2TF/blob/master/avro2tf-logo.png)
 # Background
 ## Avro2TF
-Avro2TF is a data preprocessing component inside TensorFlowIn. It is designed to fill the gap of data processing before training to make users’ training data ready to be consumed by deep learning training frameworks. It reads raw user input data with any format supported by Spark to generate Avro (LinkedIn as a heavy user) or TFRecord tensorized training data.
+Avro2TF is designed to fill the gap of data processing before training to make users’ training data ready to be consumed by deep learning training frameworks. It reads raw user input data with any format supported by Spark to generate Avro (LinkedIn as a heavy user) or TFRecord tensorized training data.
 
 Avro2TF exposes to users a JSON config to specify the tensors that a modeler wants to use in training.
 
@@ -47,7 +47,7 @@ Click the Docker icon from your application folder. Then try something like, `do
 # Install Avro2TF Open Source Docker Image
 The next step is to install and launch the Avro2TF Open Source Docker image.
 
-In your terminal, run the following to launch a container for the docker image:
+**In your terminal, run the following to launch a container for the docker image:**
 
 `docker run -p 8080:8888 --name avro2tf-offcial-tutorial linkedin/avro2tf-official-tutorial:latest`
 
@@ -58,9 +58,11 @@ Docker image from Docker Hub:
 https://cloud.docker.com/u/linkedin/repository/docker/linkedin/avro2tf-official-tutorial
 
 The tutorial contains detailed instructions on how to run it within the Jupyter notebook.
+
 ![](https://github.com/linkedin/Avro2TF/blob/master/avro2tf-assets/tutorial1.png)
 
 The tutorial sample gives you read permission. If you want to do some of your own quick experiments on it, feel free to "Make a copy" but not distribute it without noticing us.
 
-Start playing with our tutorials with movie lens and text data now! :)
+**Start playing with our tutorials with movie lens and text data now! :)**
+
 ![](https://github.com/linkedin/Avro2TF/blob/master/avro2tf-assets/tutorial2.png)
