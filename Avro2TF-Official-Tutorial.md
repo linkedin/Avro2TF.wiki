@@ -38,7 +38,7 @@ Notebook documents: a representation of all content visible in the web applicati
 # Docker Environment Setup
 The Avro2TF tutorial runs in Docker. You will need to install Docker or Docker Toolbox on your system to use it.
 
-To install Docker, visit https://docs.docker.com/engine/installation/ and follow the instructions to download and install Docker for your operating system.
+**To install Docker, visit https://docs.docker.com/engine/installation/ and follow the instructions to download and install Docker for your operating system.**
 
 After you have installed Docker, launch the Docker daemon (this happens automatically on some systems).
 
